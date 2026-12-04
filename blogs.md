@@ -9,10 +9,10 @@ layout: default
 
     {% assign blogs = site.blogs | sort: "date" | reverse %}
     {% for blog in blogs %}
-        <a href="{{ blog.url }}" class="container__item">
+        <a href="{{ blog.url | relative_url }}" class="container__item">
 
             <div class="container__item-image">
-                <img src="{{ blog.icon }}" alt="{{ blog.title }}">
+                <img src="{{ blog.icon | relative_url }}" alt="{{ blog.title }}">
             </div>
 
             <div class="container__item-description">

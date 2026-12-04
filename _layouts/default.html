@@ -19,7 +19,7 @@
     <aside class="sidebar collapsed">
         <div class="sidebar__header">
 
-            <a href="/" class="sidebar__brand">
+            <a href="{{ '/' | relative_url }}" class="sidebar__brand">
                 <span>PORTFOLIO</span>
             </a>
 
@@ -39,13 +39,13 @@
             <section class="sidebar__section">
                 <h3 class="sidebar__section-title">Information</h3>
 
-                <a href="/blogs.html" class="sidebar__button">
+                <a href="{{ '/blogs.html' | relative_url }}" class="sidebar__button">
                     <span class="icon"><i class="fa-solid fa-file-lines"></i></span>
                     <span class="label">Blogs</span>
                     <span class="badge">{{ site.blogs.size }}</span>
                 </a>
 
-                <a href="/projects.html" class="sidebar__button">
+                <a href="{{ '/projects.html' | relative_url }}"  class="sidebar__button">
                     <span class="icon"><i class="fa-solid fa-folder-open"></i></span>
                     <span class="label">Projects</span>
                     <span class="badge">{{ site.projects.size }}</span>

@@ -5,3 +5,5 @@ collections:
     output: true
 title: "Blub Development"
 description: Some description
+url: "https://darkblubje.github.io"
+baseurl: "/blub-dev"

@@ -9,10 +9,10 @@ layout: default
 
     {% assign projects = site.projects | sort: "date" | reverse %}
     {% for project in projects %}
-        <a href="{{ project.url }}" class="container__item">
+        <a href="{{ project.url | relative_url }}" class="container__item">
 
             <div class="container__item-image">
-                <img src="{{ project.icon }}" alt="{{ project.title }}">
+                <img src="{{ project.icon | relative_url  }}" alt="{{ project.title }}">
             </div>
 
             <div class="container__item-description">

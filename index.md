@@ -24,10 +24,10 @@ I love diving into the lower levels of how things work: understanding what machi
 
     {% assign blogs = site.blogs | sort: "date" | reverse %}
     {% for blog in blogs limit: 3 %}
-        <a href="{{ blog.url }}" class="container__item">
+        <a href="{{ blog.url | relative_url }}" class="container__item">
 
             <div class="container__item-image">
-                <img src="{{ blog.icon }}" alt="{{ blog.title }}">
+                <img src="{{ blog.icon | relative_url }}" alt="{{ blog.title }}">
             </div>
 
             <div class="container__item-description">
@@ -63,10 +63,10 @@ I love diving into the lower levels of how things work: understanding what machi
 
     {% assign projects = site.projects | sort: "date" | reverse %}
     {% for project in projects limit: 3 %}
-        <a href="{{ project.url }}" class="container__item">
+        <a href="{{ project.url | relative_url }}" class="container__item">
 
             <div class="container__item-image">
-                <img src="{{ project.icon }}" alt="{{ project.title }}">
+                <img src="{{ project.icon | relative_url }}" alt="{{ project.title }}">
             </div>
 
             <div class="container__item-description">
