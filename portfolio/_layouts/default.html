@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: "en" }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>
+        {{ page.title | default: site.title }}
+    </title>
+
+    <meta name="description" content="{{ site.description }}">
+
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+</head>
+<body>
+    <canvas id="algorithm-bg"></canvas>
+
+    <aside class="sidebar collapsed">
+        <div class="sidebar__header">
+
+            <a href="/" class="sidebar__brand">
+                <span>PORTFOLIO</span>
+            </a>
+
+            <button class="sidebar__button sidebar__toggle"
+                    type="button"
+                    aria-label="Toggle sidebar"
+                    aria-expanded="true">
+                <span class="icon"><i class="fa-solid fa-bars"></i></span>
+            </button>
+
+        </div>
+
+        <nav class="sidebar__nav" aria-label="Main navigation">
+            <div class="sidebar__divider"></div>
+
+            <!-- Information -->
+            <section class="sidebar__section">
+                <h3 class="sidebar__section-title">Information</h3>
+
+                <a href="/blogs.html" class="sidebar__button">
+                    <span class="icon"><i class="fa-solid fa-file-lines"></i></span>
+                    <span class="label">Blogs</span>
+                    <span class="badge">{{ site.blogs.size }}</span>
+                </a>
+
+                <a href="/projects.html" class="sidebar__button">
+                    <span class="icon"><i class="fa-solid fa-folder-open"></i></span>
+                    <span class="label">Projects</span>
+                    <span class="badge">{{ site.projects.size }}</span>
+                </a>
+            </section>
+
+            <div class="sidebar__divider"></div>
+
+            <!-- Socials -->
+            <section class="sidebar__section sidebar__socials">
+                <h3 class="sidebar__section-title">Socials</h3>
+
+                <div class="sidebar__social-buttons">
+                    <a href="https://github.com/DarkBlubje" target="blank" class="sidebar__social-button" aria-label="GitHub">
+                        <span class="icon"><i class="fa-brands fa-github"></i></span>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/developerthomas/" target="blank" class="sidebar__social-button" aria-label="LinkedIn">
+                        <span class="icon"><i class="fa-brands fa-linkedin"></i></span>
+                    </a>
+                </div>
+            </section>
+
+        </nav>
+    </aside>
+
+    <div class="main-content">
+        <main class="content-body">
+            {{ content }}
+        </main>
+
+        <br>
+
+        <footer>
+            {% if site.github.is_project_page %}
+            <span class="content-footer">This repository, <a href="{{ site.github.repository_url }}">{{ site.github.repository_name }}</a>, is maintained by <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a>.</span>
+            {% endif %}
+        </footer>
+    </div>
+</body>
+<script src="{{ '/assets/js/sidebar.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/background.js' | relative_url }}"></script>
+</html>
