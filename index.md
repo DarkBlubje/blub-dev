@@ -18,9 +18,10 @@ I love diving into the lower levels of how things work: understanding what machi
 <br>
 <br>
 
-## Latest Blogs
-
 <div class="container">
+
+    {% if site.blogs and site.blogs.size > 0 %}
+    <h2>Latest Blogs</h2>
 
     {% assign blogs = site.blogs | sort: "date" | reverse %}
     {% for blog in blogs limit: 3 %}
@@ -52,14 +53,15 @@ I love diving into the lower levels of how things work: understanding what machi
             </div>
         </a>
     {% endfor %}
+    <br>
+    {% endif %}
 
 </div>
 
-<br>
-
-## Latest Projects
-
 <div class="container">
+    
+    {% if site.projects and site.projects.size > 0 %}
+    <h2>Latest Projects</h2>
 
     {% assign projects = site.projects | sort: "date" | reverse %}
     {% for project in projects limit: 3 %}
@@ -91,5 +93,7 @@ I love diving into the lower levels of how things work: understanding what machi
             </div>
         </a>
     {% endfor %}
+    <br>
+    {% endif %}
 
 </div>
