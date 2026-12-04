@@ -677,3 +677,69 @@ html, body, div, p, input, li, a {
     }
   }
 }
+
+pre:has(code) {
+  background: linear-gradient(135deg, #15191f 0%, #0c0f17 100%);
+  border: 1px solid #292f38;
+  border-radius: 10px;
+  margin: 1.5rem 0;
+  overflow-x: auto;
+  padding: 18px 22px;
+  position: relative;
+}
+
+pre, pre code {
+  color: #d6deeb;
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  white-space: pre;
+}
+
+pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+:not(pre) > code {
+  background: #252b35;
+  border: 1px solid #343c48;
+  border-radius: 5px;
+  color: #82aaff;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.88em;
+  padding: 2px 6px;
+}
+
+.highlight .c,
+.highlight .c1,
+.highlight .cm {
+  color: #697586;
+}
+
+.highlight .k,
+.highlight .kt {
+  color: #c792ea;
+}
+
+.highlight .nf,
+.highlight .nc {
+  color: #82aaff;
+}
+
+.highlight .s,
+.highlight .s1,
+.highlight .s2 {
+  color: #c3e88d;
+}
+
+.highlight .m,
+.highlight .mi,
+.highlight .mf {
+  color: #f78c6c;
+}
+
+.highlight .o {
+  color: #89ddff;
+}
